@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ciscon Son | Professional IT Portfolio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f6f9;
+color:#333;
+transition:0.4s;
+}
+
+.dark{
+background:#111827;
+color:white;
+}
+
+header{
+background:linear-gradient(135deg,#0f172a,#1e40af);
+color:white;
+padding:100px 20px;
+text-align:center;
+}
+
+.profile{
+width:180px;
+height:180px;
+border-radius:50%;
+border:5px solid white;
+object-fit:cover;
+margin-bottom:20px;
+}
+
+header h1{
+font-size:3rem;
+}
+
+header p{
+font-size:1.2rem;
+margin-top:10px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:white;
+color:#1e40af;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+margin-top:20px;
+}
+
+nav{
+background:#111827;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav a{
+color:orange;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+section{
+padding:70px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+color:#2563eb;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:orange;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.dark .card{
+background:#1f2937;
+}
+
+.skills progress{
+width:100%;
+height:20px;
+}
+
+.project-img{
+width:100%;
+border-radius:10px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.stat{
+background:orange;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.dark .stat{
+background:#1f2937;
+}
+
+video{
+width:100%;
+border-radius:10px;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.contact button{
+padding:12px 20px;
+background:#2563eb;
+color:orange;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.social a{
+display:inline-block;
+margin:10px;
+padding:10px 15px;
+background:#2563eb;
+color:yellow;
+text-decoration:none;
+border-radius:5px;
+}
+
+footer{
+background:#111827;
+color:yellow;
+text-align:center;
+padding:25px;
+}
+
+.dark-toggle{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#2563eb;
+color:blue;
+border:none;
+padding:15px;
+border-radius:50%;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="https://via.placeholder.com/180" class="profile" alt="Profile">
+
+<h1>Cisco son</h1>
+
+<p>IT Student | Cybersecurity Enthusiast | Animator | Web Developer | kRA Retrival | Web Development | Digital Marketer | Networking</p>
+
+<a href="#" class="btn">Download CV</a>
+
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#animation">Animation</a>
+<a href="#certificates">Certificates</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="card">
+
+<p>
+Welcome to my professional portfolio. I am passionate about
+Cybersecurity, Programming, Animation, Networking and Web Development.
+My mission is to build secure, creative and innovative technology solutions.
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Professional Skills</h2>
+
+<div class="grid skills">
+
+<div class="card">
+<h3>Cybersecurity</h3>
+<progress value="75" max="100"></progress>
+</div>
+
+<div class="card">
+<h3>Programming</h3>
+<progress value="85" max="100"></progress>
+</div>
+
+<div class="card">
+<h3>Animation</h3>
+<progress value="80" max="100"></progress>
+</div>
+
+<div class="card">
+<h3>Networking</h3>
+<progress value="70" max="100"></progress>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Featured Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://via.placeholder.com/500x300" class="project-img">
+<h3>Cybersecurity Lab</h3>
+<p>Security testing and network analysis projects.</p>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/500x300" class="project-img">
+<h3>Web Development</h3>
+<p>Responsive websites built with HTML, CSS and JavaScript.</p>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/500x300" class="project-img">
+<h3>Networking Project</h3>
+<p>LAN and routing configuration practice.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="animation">
+
+<h2>Animation Portfolio</h2>
+
+<div class="grid">
+
+<div class="card">
+<video controls>
+<source src="">
+</video>
+<p>Animation Project 1</p>
+</div>
+
+<div class="card">
+<video controls>
+<source src="">
+</video>
+<p>Animation Project 2</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Achievements</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h1>10+</h1>
+<p>Projects</p>
+</div>
+
+<div class="stat">
+<h1>5+</h1>
+<p>Certificates</p>
+</div>
+
+<div class="stat">
+<h1>2+</h1>
+<p>Years Learning IT</p>
+</div>
+
+<div class="stat">
+<h1>100%</h1>
+<p>Dedication</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="certificates">
+
+<h2>Certificates</h2>
+
+<div class="grid">
+
+<div class="card">Cybersecurity Certificate</div>
+<div class="card">Programming Certificate</div>
+<div class="card">Networking Certificate</div>
+<div class="card">Animation Certificate</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Services</h2>
+
+<div class="grid">
+
+<div class="card">Website Development</div>
+<div class="card">Animation Creation</div>
+<div class="card">Cybersecurity Consulting</div>
+<div class="card">Network Setup</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Connect With Me</h2>
+
+<div class="social" style="text-align:center;">
+
+<a href="#">GitHub</a>
+<a href="#">LinkedIn</a>
+<a href="#">YouTube</a>
+<a href="#">Facebook</a>
+<a href="#">Instagram</a>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<div class="card contact">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button>Send Message</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Cisco Son | Professional IT Portfolio</p>
+
+</footer>
+
+<button class="dark-toggle" onclick="toggleDarkMode()">🌓</button>
+
+<script>
+function toggleDarkMode(){
+document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
